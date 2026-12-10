@@ -13,6 +13,8 @@
   --global-theme-color: #{$cyan-color};
   --global-theme-color-deep: #1e5a78; // 깊은 바다 — 네이비 (heading, author name)
   --global-theme-color-accent: #6dc0d8; // 물보라 — 스프레이 아쿠아 (background accent, badge)
+  // 글자용 링크 색: 테마색보다 어둡게 해 흰 배경 대비 4.5:1 이상 확보 (#3d8eb0은 3.7:1)
+  --global-link-color: #2b7396;
   --global-hover-color: #{$blue-color};
   --global-hover-text-color: #{$white-color};
   // 푸터: 수면 — 밝은 블루그레이
@@ -59,6 +61,7 @@ html[data-theme="dark"] {
   --global-text-color: #1e3a50;
   --global-text-color-light: #5a7a90;
   --global-theme-color: #{$cyan-color};
+  --global-link-color: #2b7396;
   --global-hover-color: #{$blue-color};
   --global-hover-text-color: #{$white-color};
   --global-footer-bg-color: #f5f5f5;
