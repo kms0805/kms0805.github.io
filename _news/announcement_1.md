@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our [Mitigatiting Bias in Machine Translation](https://arxiv.org/abs/2305.14016) paper is accepted to **EMNLP 2023**!
+Our [Mitigating Bias in Machine Translation](https://arxiv.org/abs/2305.14016) paper is accepted to **EMNLP 2023**!

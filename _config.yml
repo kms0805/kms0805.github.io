@@ -10,11 +10,11 @@ email: kms0805@snu.ac.kr
 # ">-" folds newlines AND strips the trailing one. A trailing newline ends up
 # inside the schema.org JSON-LD string and makes it invalid JSON.
 description: >-
-  Academic homepage of Minsung Kim, Ph.D. student at Seoul National University working on faithful and trustworthy AI.
+  Academic homepage of Minsung Kim, Ph.D. student at Seoul National University studying how language models use their own knowledge and external information.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: minsung kim, snu, machine intelligence lab, language models, trustworthy ai, agentic ai
+keywords: minsung kim, snu, machine intelligence lab, large language models, llm agents, llm training, multimodal ai, knowledge editing, machine unlearning
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: 🐋 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
