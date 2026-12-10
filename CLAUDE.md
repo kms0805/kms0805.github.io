@@ -12,14 +12,13 @@ al-folio Jekyll 테마 기반 학술 홈페이지. GitHub Pages로 자동 배포
 ### Content Files (자주 수정)
 
 - `_bibliography/papers.bib` — 논문 목록 (BibTeX). `selected={true}`로 메인 페이지 노출 제어
-- `_data/cv.yml` — CV 정보 (Education, Experience 섹션)
+- `_data/cv.yml` — 첫 페이지의 Education, Experience 섹션 데이터
 - `_news/announcement_N.md` — 뉴스/공지. N은 순번 (기존 최대 번호 + 1)
 - `_pages/about.md` — 메인 페이지 (프로필, 소개문)
 
 ### Page Files
 
 - `_pages/publications.md` — 논문 목록 페이지
-- `_pages/cv.md` — CV 페이지
 - `_pages/news.md` — 뉴스 아카이브 페이지
 
 ### Config & Assets
@@ -60,8 +59,8 @@ al-folio Jekyll 테마 기반 학술 홈페이지. GitHub Pages로 자동 배포
 
 ### Updating CV (\_data/cv.yml)
 
-- 섹션 타입: `map` (key-value), `time_table` (시간순 항목), `nested_list`
-- Education/Experience는 `time_table` 타입
+- 첫 페이지에는 `Education`, `Experience` 섹션만 표시됨 (`_includes/my_education.liquid`, `my_experience.liquid`). 그 외 섹션은 어디에도 렌더링되지 않음
+- Education/Experience는 `time_table` 형식
 - 각 항목에 `logo` 필드로 기관 로고 지정 가능 (assets/img/에 저장)
 
 ## Design Rules
@@ -86,7 +85,7 @@ al-folio Jekyll 테마 기반 학술 홈페이지. GitHub Pages로 자동 배포
 - `_includes/`, `_layouts/` 파일은 al-folio 테마 핵심 파일. 수정 시 영향 범위 확인 필요
 - papers.bib 상단의 `---\n---`는 Jekyll frontmatter. 삭제하지 말 것
 - 커밋 후 배포까지 약 2~3분 소요
-- 블로그, 프로젝트, 댓글(giscus/disqus), distill, Jupyter, JSON resume, archives/pagination 기능은 2026-12에 제거함. 다시 쓰려면 al-folio upstream에서 해당 layout/include/설정을 가져올 것
+- CV 페이지(`/cv/`), 블로그, 프로젝트, 댓글(giscus/disqus), distill, Jupyter, JSON resume, archives/pagination 기능은 2026-12에 제거함. 다시 쓰려면 al-folio upstream에서 해당 layout/include/설정을 가져올 것
 
 ## Custom Skills
 

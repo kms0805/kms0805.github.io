@@ -12,7 +12,6 @@ description: 페이지 디자인을 분석하고 개선안을 제시합니다. �
 
    - about → `_pages/about.md`, `_includes/my_education.liquid`, `_includes/my_experience.liquid`
    - publications → `_pages/publications.md`, `_includes/selected_papers.liquid`
-   - cv → `_pages/cv.md`, `_data/cv.yml`
    - 미지정 → 사용자에게 어떤 페이지를 개선할지 물어봅니다
 
 2. 해당 페이지와 관련 파일들을 읽어 현재 상태를 파악합니다

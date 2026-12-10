@@ -14,7 +14,7 @@ description: CV를 업데이트합니다. 수정할 내용을 설명하세요 (�
 
    - Education → `time_table` 형식으로 항목 추가/수정
    - Experience → `time_table` 형식으로 항목 추가/수정
-   - 새 섹션 → 기존 섹션 구조를 참고하여 추가
+   - 다른 섹션은 홈페이지에 표시되지 않음 (CV 페이지는 2026-12에 제거). 새 섹션이 필요하면 첫 페이지 템플릿(`_layouts/about.liquid`)도 함께 수정해야 함
 
 3. `time_table` 항목 구조:
 
