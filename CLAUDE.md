@@ -13,7 +13,7 @@ al-folio Jekyll 테마 기반 학술 홈페이지. GitHub Pages로 자동 배포
 
 - `_bibliography/papers.bib` — 논문 목록 (BibTeX). `selected={true}`로 메인 페이지 노출 제어
 - `_data/cv.yml` — CV 정보 (Education, Experience 섹션)
-- `_news/announcement_N.md` — 뉴스/공지. N은 순번 (현재 1~7)
+- `_news/announcement_N.md` — 뉴스/공지. N은 순번 (기존 최대 번호 + 1)
 - `_pages/about.md` — 메인 페이지 (프로필, 소개문)
 
 ### Page Files
@@ -75,15 +75,18 @@ al-folio Jekyll 테마 기반 학술 홈페이지. GitHub Pages로 자동 배포
 ## Deployment
 
 - master branch push → GitHub Actions 자동 배포
-- Workflow: `.github/workflows/deploy.yml`
+- Workflow: `.github/workflows/deploy.yml` (ubuntu-latest, Ruby 3.4)
+- Ruby 버전은 `"3.4"`처럼 시리즈로 지정할 것. `3.2.2` 같은 정확한 패치로 고정하면 runner 이미지가 바뀔 때 해당 Ruby 빌드가 없어 배포가 깨진다 (2026-12에 실제로 발생)
 - 로컬 빌드 테스트: `bundle exec jekyll build`
 - 로컬 서버: `bundle exec jekyll serve`
+- 로컬 Ruby는 rbenv의 3.1.4로 CI와 다르다. `Gemfile.lock`이 없으면 `bundle`이 bundler 4.x로 실행되어 오류가 나므로, 처음 한 번 `bundle _2.4.22_ install`로 lock을 만들면 이후 `bundle exec`가 정상 동작한다
 
 ## Important Notes
 
 - `_includes/`, `_layouts/` 파일은 al-folio 테마 핵심 파일. 수정 시 영향 범위 확인 필요
 - papers.bib 상단의 `---\n---`는 Jekyll frontmatter. 삭제하지 말 것
 - 커밋 후 배포까지 약 2~3분 소요
+- 블로그, 프로젝트, 댓글(giscus/disqus), distill, Jupyter, JSON resume, archives/pagination 기능은 2026-12에 제거함. 다시 쓰려면 al-folio upstream에서 해당 layout/include/설정을 가져올 것
 
 ## Custom Skills
 

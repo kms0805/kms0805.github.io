@@ -9,6 +9,7 @@ description: 로컬에서 Jekyll 빌드를 테스트하여 배포 전 문제를 
 ## Instructions
 
 1. `bundle exec jekyll build` 실행
+   - bundler 버전 오류가 나면 먼저 `bundle _2.4.22_ install`로 `Gemfile.lock`을 만든 뒤 다시 실행
 
 2. 빌드 결과 분석:
 

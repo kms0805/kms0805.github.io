@@ -13,6 +13,8 @@ bundle exec jekyll serve   # http://localhost:4000
 bundle exec jekyll build   # one-off build into _site/
 ```
 
+CI builds with Ruby 3.4 (see `.github/workflows/deploy.yml`).
+
 Formatting is checked in CI:
 
 ```bash
